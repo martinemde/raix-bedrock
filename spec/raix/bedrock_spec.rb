@@ -5,7 +5,7 @@ RSpec.describe Raix::Bedrock do
     expect(Raix::Bedrock::VERSION).not_to be nil
   end
 
-  it "does something useful" do
-    expect(false).to eq(true)
+  it "provides a Bedrock provider for Raix" do
+    expect(Raix::Bedrock::Provider).to be_a(Class)
   end
 end
